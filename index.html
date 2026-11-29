@@ -1,0 +1,1520 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LORENA ORLANDO · links</title>
+  <meta name="description" content="Música, fotografía, escritura, net art, diseño web y magick: todos los links de Lorena Orlando." />
+  <meta name="theme-color" content="#8441B7" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="LORENA ORLANDO · links" />
+  <meta property="og:description" content="Música, fotografía, escritura, net art, diseño web y magick: todos los links de Lorena Orlando." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://links.lorenaorlando.com/" />
+  <meta property="og:image" content="https://lorenaorlando.com/assets/FAVICON.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LORENA ORLANDO · links" />
+  <meta name="twitter:description" content="Música, fotografía, escritura, net art, diseño web y magick: todos los links de Lorena Orlando." />
+  <meta name="twitter:image" content="https://lorenaorlando.com/assets/FAVICON.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://lorenaorlando.com/assets/FAVICON.png" />
+  <link rel="apple-touch-icon" href="https://lorenaorlando.com/assets/FAVICON.png" />
+
+  <!-- Google Fonts: Lacquer & Funnel Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Lacquer&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --lila: #8441B7;
+      --morado: #360185;
+      --violeta: #8F0177;
+      --magenta: #DE1A58;
+      --mostaza: #F4B342;
+      --crema: #FFF0D6;
+
+      --shadow-title: 0.25rem 0.35rem 0.7rem rgba(54, 1, 133, 0.85);
+      --shadow-small: 0.12rem 0.18rem 0.35rem rgba(54, 1, 133, 0.85);
+      --shadow-card: 0 12px 28px rgba(54, 1, 133, 0.32);
+      --shadow-card-hover: 0 16px 34px rgba(54, 1, 133, 0.45);
+      --radius-card: 14px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      background-color: var(--lila);
+      color: var(--crema);
+      font-family: 'Funnel Display', system-ui, -apple-system, sans-serif;
+      letter-spacing: -0.015em;
+      line-height: 1.45;
+      overflow-x: hidden;
+      position: relative;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Toda regla que use Lacquer lleva text-transform: lowercase siempre */
+    .font-lacquer {
+      font-family: 'Lacquer', cursive, sans-serif;
+      text-transform: lowercase;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      padding: 0;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--mostaza);
+      outline-offset: 3px;
+    }
+
+    /* =========================================
+       FONDO DE NUBES FLOTANTES
+    ========================================= */
+    .clouds-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .cloud {
+      position: absolute;
+      height: auto;
+      user-select: none;
+      will-change: transform;
+      filter: drop-shadow(0 14px 24px rgba(54, 1, 133, 0.28));
+    }
+
+    .cloud-1 { top: 3%;  left: -8%;  width: 210px; opacity: 0.85; animation: floatA 18s ease-in-out infinite; animation-delay: -3s; }
+    .cloud-2 { top: 10%; right: -6%; width: 240px; opacity: 0.8;  animation: floatB 22s ease-in-out infinite; animation-delay: -9s; }
+    .cloud-3 { top: 24%; left: 4%;   width: 140px; opacity: 0.7;  animation: floatC 16s ease-in-out infinite; animation-delay: -5s; }
+    .cloud-4 { top: 36%; right: -9%; width: 270px; opacity: 0.78; animation: floatA 25s ease-in-out infinite; animation-delay: -12s; }
+    .cloud-5 { top: 49%; left: -10%; width: 250px; opacity: 0.82; animation: floatB 20s ease-in-out infinite; animation-delay: -7s; }
+    .cloud-6 { top: 62%; right: 6%;  width: 155px; opacity: 0.72; animation: floatC 19s ease-in-out infinite; animation-delay: -14s; }
+    .cloud-7 { top: 73%; left: -4%;  width: 220px; opacity: 0.78; animation: floatA 23s ease-in-out infinite; animation-delay: -2s; }
+    .cloud-8 { top: 83%; right: -7%; width: 260px; opacity: 0.84; animation: floatB 21s ease-in-out infinite; animation-delay: -11s; }
+    .cloud-9 { top: 91%; left: 18%;  width: 165px; opacity: 0.68; animation: floatC 17s ease-in-out infinite; animation-delay: -6s; }
+
+    @media (min-width: 720px) {
+      .cloud-1 { left: 4%;   width: 260px; }
+      .cloud-2 { right: 4%;  width: 290px; }
+      .cloud-3 { left: 12%;  width: 170px; }
+      .cloud-4 { right: 3%;  width: 310px; }
+      .cloud-5 { left: 2%;   width: 280px; }
+      .cloud-6 { right: 10%; width: 190px; }
+      .cloud-7 { left: 6%;   width: 250px; }
+      .cloud-8 { right: 5%;  width: 300px; }
+      .cloud-9 { left: 24%;  width: 190px; }
+    }
+
+    @keyframes floatA {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(-1deg); }
+      50%      { transform: translate3d(16px, -14px, 0) rotate(1.5deg); }
+    }
+
+    @keyframes floatB {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(1deg); }
+      50%      { transform: translate3d(-18px, -12px, 0) rotate(-1.5deg); }
+    }
+
+    @keyframes floatC {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+      50%      { transform: translate3d(12px, 14px, 0) rotate(2deg); }
+    }
+
+    /* =========================================
+       COLUMNA CENTRAL (MÁX 560PX)
+    ========================================= */
+    .page-wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 560px;
+      margin: 0 auto;
+      padding: 18px 16px 64px;
+    }
+
+    /* Barra superior con botones de idioma */
+    .top-bar {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .lang-btn {
+      font-family: 'Lacquer', cursive, sans-serif;
+      text-transform: lowercase;
+      font-size: 1.05rem;
+      line-height: 1;
+      min-height: 44px;
+      min-width: 58px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      color: var(--crema);
+      background: rgba(54, 1, 133, 0.42);
+      border: 1.5px solid rgba(255, 240, 214, 0.24);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      text-shadow: var(--shadow-small);
+      box-shadow: 0 6px 16px rgba(54, 1, 133, 0.25);
+      transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+                  background-color 0.18s ease,
+                  color 0.18s ease,
+                  border-color 0.18s ease;
+    }
+
+    .lang-btn:hover {
+      background: var(--mostaza);
+      color: var(--morado);
+      border-color: var(--mostaza);
+      text-shadow: none;
+      transform: translateY(-1px) rotate(-2deg);
+    }
+
+    .lang-btn.is-active {
+      background: var(--crema);
+      color: var(--morado);
+      border-color: var(--crema);
+      text-shadow: none;
+      transform: rotate(1.5deg);
+    }
+
+    .lang-btn.is-active:hover {
+      background: var(--mostaza);
+      border-color: var(--mostaza);
+    }
+
+    /* =========================================
+       CABECERA Y CABEZA 3D
+    ========================================= */
+    .hero {
+      text-align: center;
+      padding: 6px 4px 18px;
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      margin: 0;
+      font-family: 'Lacquer', cursive, sans-serif;
+      text-transform: lowercase;
+      font-size: clamp(1.45rem, 5.2vw, 1.9rem);
+      color: var(--crema);
+      text-shadow: var(--shadow-small);
+      transform: rotate(-3.2deg);
+    }
+
+    .hero-title {
+      margin: 2px 0 4px;
+      font-family: 'Lacquer', cursive, sans-serif;
+      text-transform: lowercase;
+      font-size: clamp(4.2rem, 19vw, 6.2rem);
+      line-height: 0.94;
+      font-weight: 400;
+      color: var(--crema);
+      text-shadow: var(--shadow-title);
+      transform: rotate(-1.4deg);
+      text-wrap: balance;
+    }
+
+    .head-stage {
+      position: relative;
+      width: min(100%, 340px);
+      height: 310px;
+      margin: 4px auto 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .head-poster-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 1;
+      transition: opacity 0.55s ease;
+      filter: drop-shadow(0 18px 32px rgba(54, 1, 133, 0.45));
+    }
+
+    .head-poster-layer.is-hidden {
+      opacity: 0;
+    }
+
+    model-viewer#head-viewer {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      background-color: transparent;
+      --poster-color: transparent;
+      --progress-bar-color: transparent;
+      --progress-bar-height: 0px;
+      outline: none;
+    }
+
+    model-viewer#head-viewer::part(default-progress-bar) {
+      display: none;
+    }
+
+    .drag-pill {
+      position: absolute;
+      right: 4px;
+      bottom: 22px;
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(54, 1, 133, 0.72);
+      border: 1.5px solid rgba(255, 240, 214, 0.28);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      color: var(--crema);
+      font-family: 'Lacquer', cursive, sans-serif;
+      text-transform: lowercase;
+      font-size: 0.98rem;
+      line-height: 1;
+      text-shadow: var(--shadow-small);
+      box-shadow: 0 10px 22px rgba(54, 1, 133, 0.42);
+      transform: rotate(3.5deg);
+      pointer-events: none;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+      animation: nudgePill 2.8s ease-in-out infinite;
+    }
+
+    .drag-pill.is-dismissed {
+      opacity: 0;
+      transform: rotate(3.5deg) scale(0.88);
+    }
+
+    .drag-icon {
+      width: 19px;
+      height: 19px;
+      color: var(--mostaza);
+      flex-shrink: 0;
+    }
+
+    @keyframes nudgePill {
+      0%, 100% { transform: rotate(3.5deg) translateY(0); }
+      50%      { transform: rotate(1.5deg) translateY(-4px); }
+    }
+
+    .hero-site-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 6px 16px;
+      margin: 2px auto 6px;
+      font-family: 'Lacquer', cursive, sans-serif;
+      text-transform: lowercase;
+      font-size: clamp(1.18rem, 4.4vw, 1.45rem);
+      color: var(--crema);
+      text-shadow: var(--shadow-small);
+      border-bottom: 2px dashed rgba(244, 179, 66, 0.75);
+      transform: rotate(-1.2deg);
+      transition: color 0.18s ease, border-color 0.18s ease, transform 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .hero-site-link:hover {
+      color: var(--mostaza);
+      border-color: var(--mostaza);
+      transform: translateY(-1px) rotate(0deg);
+    }
+
+    .hero-tagline {
+      margin: 4px auto 0;
+      font-family: 'Lacquer', cursive, sans-serif;
+      text-transform: lowercase;
+      font-size: clamp(1.35rem, 5vw, 1.75rem);
+      line-height: 1.18;
+      color: var(--crema);
+      text-shadow: var(--shadow-small);
+      transform: rotate(1.3deg);
+      text-wrap: balance;
+    }
+
+    /* =========================================
+       SECCIONES Y TARJETAS
+    ========================================= */
+    .links-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    /* Tarjetas destacadas (crema + letras moradas, hover mostaza) */
+    .card-featured {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 18px;
+      border-radius: var(--radius-card);
+      background: var(--crema);
+      color: var(--morado);
+      box-shadow: var(--shadow-card);
+      border: 2px solid rgba(54, 1, 133, 0.08);
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+                  background-color 0.2s ease,
+                  box-shadow 0.2s ease;
+    }
+
+    .card-featured:hover {
+      background: var(--mostaza);
+      box-shadow: var(--shadow-card-hover);
+      transform: translateY(-2px) rotate(0deg);
+    }
+
+    .card-featured:active {
+      transform: scale(0.99);
+    }
+
+    .tilt-left  { transform: rotate(-1.1deg); }
+    .tilt-right { transform: rotate(1.1deg); }
+    .tilt-soft  { transform: rotate(-0.7deg); }
+
+    /* Tarjeta especial Ko-fi dentro de destacados */
+    .card-featured-embed {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 18px;
+      border-radius: var(--radius-card);
+      background: var(--crema);
+      color: var(--morado);
+      box-shadow: var(--shadow-card);
+      border: 2px solid rgba(54, 1, 133, 0.08);
+      transform: rotate(-0.8deg);
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+                  background-color 0.2s ease;
+    }
+
+    .card-featured-embed:hover {
+      transform: rotate(0deg);
+    }
+
+    .card-embed-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .kofi-frame {
+      width: 100%;
+      height: 600px;
+      border: none;
+      border-radius: 10px;
+      background: #ffffff;
+      display: block;
+    }
+
+    .embed-action-link {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-family: 'Lacquer', cursive, sans-serif;
+      text-transform: lowercase;
+      font-size: 1.02rem;
+      line-height: 1;
+      transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+                  background-color 0.18s ease,
+                  color 0.18s ease;
+    }
+
+    .card-featured-embed .embed-action-link {
+      background: var(--morado);
+      color: var(--crema);
+    }
+
+    .card-featured-embed .embed-action-link:hover {
+      background: var(--mostaza);
+      color: var(--morado);
+      transform: translateY(-1px) rotate(-1.5deg);
+    }
+
+    /* Subtítulo "más cositas" */
+    .section-subtitle {
+      margin: 34px 0 16px;
+      text-align: center;
+      font-family: 'Lacquer', cursive, sans-serif;
+      text-transform: lowercase;
+      font-size: clamp(1.55rem, 5.5vw, 2rem);
+      color: var(--crema);
+      text-shadow: var(--shadow-small);
+      transform: rotate(-1.8deg);
+    }
+
+    /* Tarjetas normales (morado semitransparente + blur + crema) */
+    .card-normal {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 15px 18px;
+      border-radius: var(--radius-card);
+      background: rgba(54, 1, 133, 0.44);
+      color: var(--crema);
+      border: 1.5px solid rgba(255, 240, 214, 0.22);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-card);
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+                  background-color 0.2s ease,
+                  border-color 0.2s ease;
+    }
+
+    .card-normal:hover {
+      background: rgba(143, 1, 119, 0.62);
+      border-color: var(--mostaza);
+      transform: translateY(-2px) rotate(0deg);
+    }
+
+    .card-normal:active {
+      transform: scale(0.99);
+    }
+
+    .card-normal-embed {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 18px;
+      border-radius: var(--radius-card);
+      background: rgba(54, 1, 133, 0.44);
+      color: var(--crema);
+      border: 1.5px solid rgba(255, 240, 214, 0.22);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-card);
+      transform: rotate(0.9deg);
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+                  border-color 0.2s ease;
+    }
+
+    .card-normal-embed:hover {
+      border-color: var(--mostaza);
+      transform: rotate(0deg);
+    }
+
+    .card-normal-embed .embed-action-link {
+      background: var(--crema);
+      color: var(--morado);
+    }
+
+    .card-normal-embed .embed-action-link:hover {
+      background: var(--mostaza);
+      color: var(--morado);
+      transform: translateY(-1px) rotate(1.5deg);
+    }
+
+    .supascribe-shell {
+      width: 100%;
+      border-radius: 10px;
+      overflow: hidden;
+      background: rgba(255, 240, 214, 0.94);
+      color: var(--morado);
+      padding: 10px;
+    }
+
+    /* Ícono de tarjeta */
+    .card-icon {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      border-radius: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: rgba(255, 240, 214, 0.14);
+    }
+
+    .card-featured .card-icon,
+    .card-featured-embed .card-icon {
+      background: rgba(54, 1, 133, 0.08);
+    }
+
+    .card-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-icon svg {
+      width: 28px;
+      height: 28px;
+      display: block;
+    }
+
+    /* Texto dentro de tarjeta */
+    .card-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .card-title {
+      margin: 0 0 3px;
+      font-family: 'Lacquer', cursive, sans-serif;
+      text-transform: lowercase;
+      font-size: 1.28rem;
+      line-height: 1.12;
+      font-weight: 400;
+    }
+
+    .card-normal .card-title,
+    .card-normal-embed .card-title {
+      text-shadow: var(--shadow-small);
+    }
+
+    .card-desc {
+      margin: 0;
+      font-family: 'Funnel Display', system-ui, sans-serif;
+      letter-spacing: -0.015em;
+      font-size: 0.94rem;
+      font-weight: 400;
+      line-height: 1.38;
+      opacity: 0.92;
+    }
+
+    .card-normal .card-desc,
+    .card-normal-embed .card-desc {
+      text-shadow: var(--shadow-small);
+    }
+
+    /* Flechita dibujada a mano */
+    .card-arrow {
+      width: 26px;
+      height: 26px;
+      flex-shrink: 0;
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s ease;
+    }
+
+    .card-featured:hover .card-arrow,
+    .card-normal:hover .card-arrow {
+      transform: translateX(4px) rotate(-5deg);
+    }
+
+    .card-normal:hover .card-arrow {
+      color: var(--mostaza);
+    }
+
+    /* =========================================
+       PIE DE PÁGINA
+    ========================================= */
+    .site-footer {
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .footer-brand {
+      display: inline-block;
+      padding: 10px 16px;
+      font-family: 'Lacquer', cursive, sans-serif;
+      text-transform: lowercase;
+      font-size: 1.05rem;
+      color: var(--crema);
+      text-shadow: var(--shadow-small);
+      opacity: 0.9;
+      transition: color 0.18s ease, transform 0.18s ease;
+    }
+
+    .footer-brand:hover {
+      color: var(--mostaza);
+      transform: rotate(-2deg);
+    }
+
+    /* =========================================
+       BANNER DE COOKIES Y LINK "cookies"
+    ========================================= */
+    .cookie-banner {
+      position: fixed;
+      left: 14px;
+      bottom: 14px;
+      z-index: 50;
+      max-width: min(350px, calc(100vw - 28px));
+      padding: 16px 18px;
+      border-radius: var(--radius-card);
+      background: rgba(54, 1, 133, 0.92);
+      color: var(--crema);
+      border: 1.5px solid rgba(255, 240, 214, 0.28);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 18px 40px rgba(54, 1, 133, 0.65);
+      transform: rotate(-1deg);
+    }
+
+    .cookie-banner[hidden] {
+      display: none;
+    }
+
+    .cookie-title {
+      margin: 0 0 6px;
+      font-family: 'Lacquer', cursive, sans-serif;
+      text-transform: lowercase;
+      font-size: 1.18rem;
+      line-height: 1.15;
+      color: var(--mostaza);
+      text-shadow: var(--shadow-small);
+    }
+
+    .cookie-text {
+      margin: 0 0 12px;
+      font-size: 0.87rem;
+      line-height: 1.4;
+      color: var(--crema);
+    }
+
+    .cookie-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .cookie-btn {
+      font-family: 'Lacquer', cursive, sans-serif;
+      text-transform: lowercase;
+      font-size: 0.96rem;
+      line-height: 1;
+      min-height: 40px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      transition: transform 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+    }
+
+    .cookie-btn-accept {
+      background: var(--crema);
+      color: var(--morado);
+    }
+
+    .cookie-btn-accept:hover {
+      background: var(--mostaza);
+      transform: translateY(-1px);
+    }
+
+    .cookie-btn-decline {
+      background: transparent;
+      color: var(--crema);
+      border: 1.5px solid rgba(255, 240, 214, 0.35);
+    }
+
+    .cookie-btn-decline:hover {
+      border-color: var(--mostaza);
+      color: var(--mostaza);
+    }
+
+    .cookies-reopen {
+      position: fixed;
+      left: 14px;
+      bottom: 12px;
+      z-index: 40;
+      min-height: 36px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(54, 1, 133, 0.56);
+      border: 1px solid rgba(255, 240, 214, 0.25);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: var(--crema);
+      font-family: 'Lacquer', cursive, sans-serif;
+      text-transform: lowercase;
+      font-size: 0.85rem;
+      text-shadow: var(--shadow-small);
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+
+    .cookies-reopen:hover {
+      background: var(--mostaza);
+      color: var(--morado);
+      text-shadow: none;
+    }
+
+    .cookies-reopen[hidden] {
+      display: none;
+    }
+
+    /* =========================================
+       PREFERS-REDUCED-MOTION (SIN ANIMACIONES)
+    ========================================= */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+      }
+
+      .cloud,
+      .drag-pill {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- 1. Nubes flotantes de fondo -->
+  <div class="clouds-bg" aria-hidden="true">
+    <img class="cloud cloud-1" src="https://lorenaorlando.com/assets/1.png" alt="" onerror="this.style.display='none'" />
+    <img class="cloud cloud-2" src="https://lorenaorlando.com/assets/2.png" alt="" onerror="this.style.display='none'" />
+    <img class="cloud cloud-3" src="https://lorenaorlando.com/assets/4.png" alt="" onerror="this.style.display='none'" />
+    <img class="cloud cloud-4" src="https://lorenaorlando.com/assets/5.png" alt="" onerror="this.style.display='none'" />
+    <img class="cloud cloud-5" src="https://lorenaorlando.com/assets/6.png" alt="" onerror="this.style.display='none'" />
+    <img class="cloud cloud-6" src="https://lorenaorlando.com/assets/1.png" alt="" onerror="this.style.display='none'" />
+    <img class="cloud cloud-7" src="https://lorenaorlando.com/assets/4.png" alt="" onerror="this.style.display='none'" />
+    <img class="cloud cloud-8" src="https://lorenaorlando.com/assets/2.png" alt="" onerror="this.style.display='none'" />
+    <img class="cloud cloud-9" src="https://lorenaorlando.com/assets/6.png" alt="" onerror="this.style.display='none'" />
+  </div>
+
+  <main class="page-wrap">
+    <!-- 2. Selector de idioma -->
+    <div class="top-bar">
+      <div class="lang-switch" role="group" aria-label="Idioma / Language">
+        <button type="button" class="lang-btn is-active" data-lang-btn="es" aria-pressed="true">esp</button>
+        <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">eng</button>
+      </div>
+    </div>
+
+    <!-- 3, 4, 5, 6. Cabecera + cabeza 3D -->
+    <header class="hero">
+      <p class="hero-kicker" data-i18n="hero_kicker">hola! soy</p>
+      <h1 class="hero-title">Lorena</h1>
+
+      <div id="head-stage" class="head-stage">
+        <img
+          id="head-poster-layer"
+          class="head-poster-layer"
+          src="https://lorenaorlando.com/assets/HEAD_POSTER.webp"
+          alt="Lorena Orlando"
+        />
+
+        <div id="drag-pill" class="drag-pill" aria-hidden="true" hidden>
+          <svg class="drag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12a9 9 0 1 1-3.2-6.9" />
+            <path d="M21 3v5.5h-5.5" />
+          </svg>
+          <span data-i18n="drag_me">tócame!</span>
+        </div>
+      </div>
+
+      <a
+        class="hero-site-link"
+        href="https://lorenaorlando.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-link-name="lorenaorlando"
+      >lorenaorlando.com</a>
+
+      <p class="hero-tagline" data-i18n="hero_tagline">y hago muuuchas cosas...</p>
+    </header>
+
+    <!-- 7. Links destacados -->
+    <section class="links-stack" aria-label="Links destacados">
+      <!-- youtube: sobre la duda -->
+      <a
+        class="card-featured tilt-left"
+        href="https://youtu.be/JyTMj3fVK0Y"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-link-name="youtube_duda"
+      >
+        <span class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 28 20" fill="none">
+            <rect x="0.5" y="0.5" width="27" height="19" rx="5.5" fill="#DE1A58" />
+            <path d="M11.5 6.2L18.5 10l-7 3.8V6.2z" fill="#FFF0D6" />
+          </svg>
+        </span>
+        <span class="card-body">
+          <h2 class="card-title" data-i18n="title_yt_duda">sobre la duda</h2>
+          <p class="card-desc">youtube</p>
+        </span>
+        <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 12.6c4.8-.6 10.2-.5 15-.2" />
+          <path d="M14.2 6.8c2.2 1.9 3.9 3.6 5.2 5.4-1.7 1.8-3.4 3.5-5.4 5.1" />
+        </svg>
+      </a>
+
+      <!-- youtube: sobre la autocensura -->
+      <a
+        class="card-featured tilt-right"
+        href="https://youtu.be/NeHjS9VdTOQ"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-link-name="youtube_autocensura"
+      >
+        <span class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 28 20" fill="none">
+            <rect x="0.5" y="0.5" width="27" height="19" rx="5.5" fill="#DE1A58" />
+            <path d="M11.5 6.2L18.5 10l-7 3.8V6.2z" fill="#FFF0D6" />
+          </svg>
+        </span>
+        <span class="card-body">
+          <h2 class="card-title" data-i18n="title_yt_autocensura">sobre la autocensura</h2>
+          <p class="card-desc">youtube</p>
+        </span>
+        <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 12.6c4.8-.6 10.2-.5 15-.2" />
+          <path d="M14.2 6.8c2.2 1.9 3.9 3.6 5.2 5.4-1.7 1.8-3.4 3.5-5.4 5.1" />
+        </svg>
+      </a>
+
+      <!-- pragmagick.app -->
+      <a
+        class="card-featured tilt-left"
+        href="https://pragmagick.app"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-link-name="pragmagick"
+      >
+        <span class="card-icon">
+          <img src="https://lorenaorlando.com/assets/PRAGMAGICKAPP.png" alt="" onerror="this.style.display='none'" />
+        </span>
+        <span class="card-body">
+          <h2 class="card-title">pragmagick.app</h2>
+          <p class="card-desc" data-i18n="desc_pragmagick">app gratis para lecturas de tarot</p>
+        </span>
+        <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 12.6c4.8-.6 10.2-.5 15-.2" />
+          <path d="M14.2 6.8c2.2 1.9 3.9 3.6 5.2 5.4-1.7 1.8-3.4 3.5-5.4 5.1" />
+        </svg>
+      </a>
+
+      <!-- portafolio de diseño web -->
+      <a
+        class="card-featured tilt-right"
+        href="https://lorenaorlando.click"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-link-name="web_portfolio"
+      >
+        <span class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="15" rx="3" />
+            <path d="M3 9h18" />
+            <circle cx="6.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+            <circle cx="9.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+            <path d="M9 14l2.2-2.2L13.5 14l2.5-2.5" />
+          </svg>
+        </span>
+        <span class="card-body">
+          <h2 class="card-title" data-i18n="title_web_portfolio">portafolio de diseño web</h2>
+          <p class="card-desc" data-i18n="desc_web_portfolio">un sistema operativo pero de mis proyectos</p>
+        </span>
+        <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 12.6c4.8-.6 10.2-.5 15-.2" />
+          <path d="M14.2 6.8c2.2 1.9 3.9 3.6 5.2 5.4-1.7 1.8-3.4 3.5-5.4 5.1" />
+        </svg>
+      </a>
+
+      <!-- discografía -->
+      <a
+        class="card-featured tilt-left"
+        href="https://lorenaorlando.com/#discografia"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-link-name="discografia"
+      >
+        <span class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9" />
+            <circle cx="12" cy="12" r="2.5" />
+            <path d="M12 6a6 6 0 0 1 5.2 3" />
+          </svg>
+        </span>
+        <span class="card-body">
+          <h2 class="card-title" data-i18n="title_discografia">discografía</h2>
+          <p class="card-desc" data-i18n="desc_discografia">escucha mi música</p>
+        </span>
+        <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 12.6c4.8-.6 10.2-.5 15-.2" />
+          <path d="M14.2 6.8c2.2 1.9 3.9 3.6 5.2 5.4-1.7 1.8-3.4 3.5-5.4 5.1" />
+        </svg>
+      </a>
+
+      <!-- portafolio de fotografía -->
+      <a
+        class="card-featured tilt-right"
+        href="https://lorenaorlando.art"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-link-name="photo_portfolio"
+      >
+        <span class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h2l1.4-2h4.2l1.4 2h2A2.5 2.5 0 0 1 20 8.5v8.5a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17V8.5z" />
+            <circle cx="12" cy="12.5" r="3.5" />
+          </svg>
+        </span>
+        <span class="card-body">
+          <h2 class="card-title" data-i18n="title_photo_portfolio">portafolio de fotografía</h2>
+        </span>
+        <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 12.6c4.8-.6 10.2-.5 15-.2" />
+          <path d="M14.2 6.8c2.2 1.9 3.9 3.6 5.2 5.4-1.7 1.8-3.4 3.5-5.4 5.1" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- 8. y hay más!!!! -->
+    <h2 class="section-subtitle" data-i18n="more_stuff">y hay más!!!!</h2>
+
+    <section class="links-stack" aria-label="Más links">
+      <!-- mi substack + Supascribe -->
+      <article class="card-normal-embed">
+        <div class="card-embed-header">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 4h14" />
+              <path d="M5 8h14" />
+              <path d="M5 12h14v8l-7-4-7 4v-8z" />
+            </svg>
+          </span>
+          <div class="card-body">
+            <h3 class="card-title" data-i18n="title_substack">mi substack</h3>
+            <p class="card-desc" data-i18n="desc_substack">brutalmente honesta: lo que escribo</p>
+          </div>
+        </div>
+
+        <div class="supascribe-shell">
+          <div data-supascribe-embed-id="59190241344" data-supascribe-feed></div>
+        </div>
+
+        <a
+          class="embed-action-link"
+          href="https://brutalmentehonesta.substack.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-link-name="substack"
+          data-i18n="open_substack"
+        >abrir substack ↗</a>
+      </article>
+
+      <!-- lorenalandia (mundo 3D) -->
+      <a
+        class="card-normal tilt-left"
+        href="https://newart.city/show/lorenalandia"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-link-name="lorenalandia_3d"
+      >
+        <span class="card-icon">
+          <img src="https://lorenaorlando.com/assets/LORENALANDIA_3D_WEB.png" alt="" onerror="this.style.display='none'" />
+        </span>
+        <span class="card-body">
+          <h3 class="card-title" data-i18n="title_3d_world">lorenalandia (mundo 3D)</h3>
+          <p class="card-desc">LORENALANDIA 3D</p>
+        </span>
+        <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 12.6c4.8-.6 10.2-.5 15-.2" />
+          <path d="M14.2 6.8c2.2 1.9 3.9 3.6 5.2 5.4-1.7 1.8-3.4 3.5-5.4 5.1" />
+        </svg>
+      </a>
+
+      <!-- dfos -->
+      <a
+        class="card-normal tilt-right"
+        href="https://lorenalandia.dfos.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-link-name="dfos"
+      >
+        <span class="card-icon">
+          <img src="https://lorenaorlando.com/assets/DFOS.png" alt="" onerror="this.style.display='none'" />
+        </span>
+        <span class="card-body">
+          <h3 class="card-title">dfos</h3>
+          <p class="card-desc" data-i18n="desc_dfos">lorenalandia en dfos</p>
+        </span>
+        <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 12.6c4.8-.6 10.2-.5 15-.2" />
+          <path d="M14.2 6.8c2.2 1.9 3.9 3.6 5.2 5.4-1.7 1.8-3.4 3.5-5.4 5.1" />
+        </svg>
+      </a>
+
+      <!-- amigaaah -->
+      <a
+        class="card-normal tilt-left"
+        href="https://pragmagick.app/amigah"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-link-name="amigaaah"
+      >
+        <span class="card-icon">
+          <img src="https://lorenaorlando.com/assets/AMIGAH.png" alt="" onerror="this.style.display='none'" />
+        </span>
+        <span class="card-body">
+          <h3 class="card-title">amigaaah</h3>
+          <p class="card-desc" data-i18n="desc_amigaaah">oráculo de stickers</p>
+        </span>
+        <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 12.6c4.8-.6 10.2-.5 15-.2" />
+          <path d="M14.2 6.8c2.2 1.9 3.9 3.6 5.2 5.4-1.7 1.8-3.4 3.5-5.4 5.1" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- 9. Pie -->
+    <footer class="site-footer">
+      <a
+        class="footer-brand"
+        href="https://lorenaorlando.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-link-name="footer_home"
+      >lorenaorlando.com</a>
+    </footer>
+  </main>
+
+  <!-- Aviso de cookies (solo UE/EEE/UK/CH o país desconocido) -->
+  <aside id="cookie-banner" class="cookie-banner" role="dialog" aria-labelledby="cookie-title" hidden>
+    <h2 id="cookie-title" class="cookie-title" data-i18n="cookie_title">¿me dejas contar las visitas?</h2>
+    <p class="cookie-text" data-i18n="cookie_text">Uso Google Analytics para saber qué partes del sitio se ven más. Usa cookies, pero nada de publicidad.</p>
+    <div class="cookie-actions">
+      <button type="button" id="cookie-accept" class="cookie-btn cookie-btn-accept" data-i18n="cookie_accept">dale!</button>
+      <button type="button" id="cookie-decline" class="cookie-btn cookie-btn-decline" data-i18n="cookie_decline">no, gracias</button>
+    </div>
+  </aside>
+
+  <button type="button" id="cookies-reopen" class="cookies-reopen" hidden>cookies</button>
+
+  <!-- Script de Supascribe -->
+  <script src="https://js.supascribe.com/v1/loader/KqxuINKFv1ORBb8ZIZL9Ax1OB9k1.js" async></script>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var GA_ID = 'G-D5MZNYQB7Q';
+      var LANG_KEY = 'lorena_links_lang';
+      var CONSENT_KEY = 'lorena_ga_consent';
+      var PROMPTED_KEY = 'lorena_ga_prompted';
+
+      // Países en español: España, Latinoamérica, Brasil y Guinea Ecuatorial
+      var SPANISH_COUNTRIES = new Set([
+        'ES', 'AR', 'BO', 'CL', 'CO', 'CR', 'CU', 'DO', 'EC', 'SV',
+        'GT', 'HN', 'MX', 'NI', 'PA', 'PY', 'PE', 'PR', 'UY', 'VE',
+        'BR', 'GQ'
+      ]);
+
+      // Países donde se muestra el aviso de cookies (UE + EEE + UK + Suiza)
+      var CONSENT_COUNTRIES = new Set([
+        'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR',
+        'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL',
+        'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE',
+        'IS', 'LI', 'NO', 'GB', 'CH'
+      ]);
+
+      var COPY = {
+        es: {
+          hero_kicker: 'hola! soy',
+          drag_me: 'tócame!',
+          hero_tagline: 'y hago muuuchas cosas...',
+          title_yt_duda: 'sobre la duda',
+          title_yt_autocensura: 'sobre la autocensura',
+          desc_pragmagick: 'app gratis para lecturas de tarot',
+          title_web_portfolio: 'portafolio de diseño web',
+          desc_web_portfolio: 'un sistema operativo pero de mis proyectos',
+          title_discografia: 'discografía',
+          desc_discografia: 'escucha mi música',
+          title_photo_portfolio: 'portafolio de fotografía',
+          more_stuff: 'y hay más!!!!',
+          title_substack: 'mi substack',
+          desc_substack: 'brutalmente honesta: lo que escribo',
+          open_substack: 'abrir substack ↗',
+          title_3d_world: 'lorenalandia (mundo 3D)',
+          desc_dfos: 'lorenalandia en dfos',
+          desc_amigaaah: 'oráculo de stickers',
+          cookie_title: '¿me dejas contar las visitas?',
+          cookie_text: 'Uso Google Analytics para saber qué partes del sitio se ven más. Usa cookies, pero nada de publicidad.',
+          cookie_accept: 'dale!',
+          cookie_decline: 'no, gracias'
+        },
+        en: {
+          hero_kicker: "hi! i'm",
+          drag_me: 'drag me!',
+          hero_tagline: 'and I do sooo many things...',
+          title_yt_duda: 'about doubt',
+          title_yt_autocensura: 'about self-censorship',
+          desc_pragmagick: 'free tarot reading app',
+          title_web_portfolio: 'web design portfolio',
+          desc_web_portfolio: 'an operating system, but of my projects',
+          title_discografia: 'discography',
+          desc_discografia: 'listen to my music',
+          title_photo_portfolio: 'photography portfolio',
+          more_stuff: "and there's more!!!!",
+          title_substack: 'my substack',
+          desc_substack: 'brutalmente honesta: what I write',
+          open_substack: 'open substack ↗',
+          title_3d_world: 'lorenalandia (3D world)',
+          desc_dfos: 'lorenalandia on dfos',
+          desc_amigaaah: 'sticker oracle',
+          cookie_title: 'can I count your visit?',
+          cookie_text: 'I use Google Analytics to see which parts of the site get visited the most. It uses cookies, but zero ads.',
+          cookie_accept: 'sure!',
+          cookie_decline: 'no, thanks'
+        }
+      };
+
+      /* -----------------------------
+         1. IDIOMA
+      ----------------------------- */
+      var langButtons = document.querySelectorAll('[data-lang-btn]');
+      var i18nNodes = document.querySelectorAll('[data-i18n]');
+
+      function applyLanguage(lang) {
+        var safeLang = lang === 'en' ? 'en' : 'es';
+        var dict = COPY[safeLang];
+        document.documentElement.lang = safeLang;
+
+        i18nNodes.forEach(function (node) {
+          var key = node.getAttribute('data-i18n');
+          if (dict[key]) {
+            node.textContent = dict[key];
+          }
+        });
+
+        langButtons.forEach(function (btn) {
+          var isActive = btn.getAttribute('data-lang-btn') === safeLang;
+          btn.classList.toggle('is-active', isActive);
+          btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+      }
+
+      function getBrowserFallbackLang() {
+        var navLang = (navigator.language || (navigator.languages && navigator.languages[0]) || 'en').toLowerCase();
+        return navLang.indexOf('es') === 0 ? 'es' : 'en';
+      }
+
+      langButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var chosen = btn.getAttribute('data-lang-btn');
+          try {
+            localStorage.setItem(LANG_KEY, chosen);
+          } catch (e) {}
+          applyLanguage(chosen);
+        });
+      });
+
+      var savedLang = null;
+      try {
+        savedLang = localStorage.getItem(LANG_KEY);
+      } catch (e) {}
+
+      if (savedLang === 'es' || savedLang === 'en') {
+        applyLanguage(savedLang);
+      } else {
+        applyLanguage(getBrowserFallbackLang());
+      }
+
+      /* -----------------------------
+         2. MODELO 3D + PÓSTER + TÓCAME
+      ----------------------------- */
+      var headStage = document.getElementById('head-stage');
+      var posterLayer = document.getElementById('head-poster-layer');
+      var dragPill = document.getElementById('drag-pill');
+      var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function isWebGLSupported() {
+        try {
+          if (!window.WebGLRenderingContext) return false;
+          var canvas = document.createElement('canvas');
+          var gl = canvas.getContext('webgl2') || canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+          if (!gl) return false;
+          var ext = gl.getExtension('WEBGL_lose_context');
+          if (ext) ext.loseContext();
+          return true;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      if (headStage && isWebGLSupported()) {
+        var viewer = document.createElement('model-viewer');
+        viewer.id = 'head-viewer';
+        viewer.setAttribute('src', 'https://lorenaorlando.com/assets/HEAD_EXP.glb');
+        viewer.setAttribute('poster', 'https://lorenaorlando.com/assets/HEAD_POSTER.webp');
+        viewer.setAttribute('alt', 'Cabeza 3D de Lorena Orlando');
+        viewer.setAttribute('camera-controls', '');
+        viewer.setAttribute('disable-zoom', '');
+        viewer.setAttribute('disable-pan', '');
+        viewer.setAttribute('interaction-prompt', 'none');
+        viewer.setAttribute('shadow-intensity', '0.7');
+        viewer.setAttribute('exposure', '1.05');
+        viewer.setAttribute('touch-action', 'pan-y');
+
+        if (!reducedMotion) {
+          viewer.setAttribute('auto-rotate', '');
+          viewer.setAttribute('auto-rotate-delay', '0');
+          viewer.setAttribute('rotation-per-second', '20deg');
+        }
+
+        if (dragPill) {
+          dragPill.hidden = false;
+          headStage.insertBefore(viewer, dragPill);
+        } else {
+          headStage.appendChild(viewer);
+        }
+
+        viewer.addEventListener('load', function () {
+          if (posterLayer) {
+            posterLayer.classList.add('is-hidden');
+          }
+        });
+
+        var fallbackToPoster = function () {
+          if (posterLayer) {
+            posterLayer.classList.remove('is-hidden');
+          }
+          if (dragPill) {
+            dragPill.hidden = true;
+          }
+          if (viewer.parentNode) {
+            viewer.parentNode.removeChild(viewer);
+          }
+        };
+
+        viewer.addEventListener('error', fallbackToPoster);
+
+        var dismissDragPill = function () {
+          if (dragPill && !dragPill.classList.contains('is-dismissed')) {
+            dragPill.classList.add('is-dismissed');
+          }
+        };
+
+        viewer.addEventListener('pointerdown', dismissDragPill, { passive: true });
+        viewer.addEventListener('touchstart', dismissDragPill, { passive: true });
+
+        var mvScript = document.createElement('script');
+        mvScript.type = 'module';
+        mvScript.src = 'https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js';
+        mvScript.onerror = fallbackToPoster;
+        document.head.appendChild(mvScript);
+      }
+
+      /* -----------------------------
+         3. GOOGLE ANALYTICS 4 + COOKIES
+      ----------------------------- */
+      var gaLoaded = false;
+      var gaConsentGranted = false;
+      var cookieBanner = document.getElementById('cookie-banner');
+      var cookieAcceptBtn = document.getElementById('cookie-accept');
+      var cookieDeclineBtn = document.getElementById('cookie-decline');
+      var cookiesReopenBtn = document.getElementById('cookies-reopen');
+
+      function loadGA4() {
+        gaConsentGranted = true;
+        window['ga-disable-' + GA_ID] = false;
+
+        if (gaLoaded) {
+          if (typeof window.gtag === 'function') {
+            window.gtag('consent', 'update', {
+              analytics_storage: 'granted'
+            });
+          }
+          return;
+        }
+
+        gaLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () {
+          window.dataLayer.push(arguments);
+        };
+
+        window.gtag('consent', 'default', {
+          ad_storage: 'denied',
+          ad_user_data: 'denied',
+          ad_personalization: 'denied',
+          analytics_storage: 'granted'
+        });
+
+        window.gtag('js', new Date());
+        window.gtag('config', GA_ID);
+
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+        document.head.appendChild(script);
+      }
+
+      function disableGA4() {
+        gaConsentGranted = false;
+        window['ga-disable-' + GA_ID] = true;
+        if (typeof window.gtag === 'function') {
+          window.gtag('consent', 'update', {
+            analytics_storage: 'denied'
+          });
+        }
+      }
+
+      function showConsentBanner() {
+        try {
+          localStorage.setItem(PROMPTED_KEY, '1');
+        } catch (e) {}
+        if (cookieBanner) {
+          cookieBanner.hidden = false;
+        }
+        if (cookiesReopenBtn) {
+          cookiesReopenBtn.hidden = true;
+        }
+      }
+
+      function hideConsentBannerAndShowLink() {
+        if (cookieBanner) {
+          cookieBanner.hidden = true;
+        }
+        var wasPrompted = false;
+        try {
+          wasPrompted = localStorage.getItem(PROMPTED_KEY) === '1';
+        } catch (e) {}
+        if (cookiesReopenBtn && wasPrompted) {
+          cookiesReopenBtn.hidden = false;
+        }
+      }
+
+      if (cookieAcceptBtn) {
+        cookieAcceptBtn.addEventListener('click', function () {
+          try {
+            localStorage.setItem(CONSENT_KEY, 'granted');
+            localStorage.setItem(PROMPTED_KEY, '1');
+          } catch (e) {}
+          loadGA4();
+          hideConsentBannerAndShowLink();
+        });
+      }
+
+      if (cookieDeclineBtn) {
+        cookieDeclineBtn.addEventListener('click', function () {
+          try {
+            localStorage.setItem(CONSENT_KEY, 'denied');
+            localStorage.setItem(PROMPTED_KEY, '1');
+          } catch (e) {}
+          disableGA4();
+          hideConsentBannerAndShowLink();
+        });
+      }
+
+      if (cookiesReopenBtn) {
+        cookiesReopenBtn.addEventListener('click', function () {
+          showConsentBanner();
+        });
+      }
+
+      // Tracking de clics en links
+      document.addEventListener('click', function (ev) {
+        var anchor = ev.target && ev.target.closest ? ev.target.closest('a[data-link-name]') : null;
+        if (!anchor) return;
+        var linkName = anchor.getAttribute('data-link-name');
+        if (gaConsentGranted && typeof window.gtag === 'function' && linkName) {
+          window.gtag('event', 'link_click', {
+            link_name: linkName
+          });
+        }
+      });
+
+      /* -----------------------------
+         4. GEOLOCALIZACIÓN POR IP (IDIOMA + CONSENTIMIENTO)
+      ----------------------------- */
+      function initGeoAndConsent() {
+        var storedConsent = null;
+        var wasPrompted = false;
+        try {
+          storedConsent = localStorage.getItem(CONSENT_KEY);
+          wasPrompted = localStorage.getItem(PROMPTED_KEY) === '1';
+        } catch (e) {}
+
+        var controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+        var timeoutId = controller ? setTimeout(function () { controller.abort(); }, 3500) : null;
+
+        fetch('https://get.geojs.io/v1/ip/country.json', controller ? { signal: controller.signal } : {})
+          .then(function (res) {
+            if (!res.ok) throw new Error('Geo lookup failed');
+            return res.json();
+          })
+          .then(function (data) {
+            if (timeoutId) clearTimeout(timeoutId);
+            var country = data && data.country ? String(data.country).toUpperCase() : '';
+
+            // Idioma según país solo si el usuario no eligió manualmente
+            if (savedLang !== 'es' && savedLang !== 'en' && country) {
+              applyLanguage(SPANISH_COUNTRIES.has(country) ? 'es' : 'en');
+            }
+
+            // Consentimiento según país
+            if (storedConsent === 'granted') {
+              loadGA4();
+              if (wasPrompted && cookiesReopenBtn) cookiesReopenBtn.hidden = false;
+            } else if (storedConsent === 'denied') {
+              disableGA4();
+              if (wasPrompted && cookiesReopenBtn) cookiesReopenBtn.hidden = false;
+            } else if (!country || CONSENT_COUNTRIES.has(country)) {
+              showConsentBanner();
+            } else {
+              loadGA4();
+            }
+          })
+          .catch(function () {
+            if (timeoutId) clearTimeout(timeoutId);
+
+            if (storedConsent === 'granted') {
+              loadGA4();
+              if (wasPrompted && cookiesReopenBtn) cookiesReopenBtn.hidden = false;
+            } else if (storedConsent === 'denied') {
+              disableGA4();
+              if (wasPrompted && cookiesReopenBtn) cookiesReopenBtn.hidden = false;
+            } else {
+              // Si no se sabe el país, se pregunta
+              showConsentBanner();
+            }
+          });
+      }
+
+      initGeoAndConsent();
+    })();
+  </script>
+</body>
+</html>
