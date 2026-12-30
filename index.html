@@ -94,6 +94,10 @@
       outline-offset: 3px;
     }
 
+    [hidden] {
+      display: none !important;
+    }
+
     /* =========================================
        FONDO DE NUBES FLOTANTES
     ========================================= */
@@ -855,13 +859,39 @@
 
     <!-- 7. Links destacados -->
     <section class="links-stack" aria-label="Links destacados">
-      <!-- youtube: sobre la duda -->
+      <!-- youtube: sobre la ia -->
       <a
         class="card-featured tilt-left"
+        href="https://youtu.be/G825detd56s?si=4xShZrg9G7l_7A5G"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-link-name="youtube_ia"
+        data-lang-only="es"
+      >
+        <span class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 28 20" fill="none">
+            <rect x="0.5" y="0.5" width="27" height="19" rx="5.5" fill="#DE1A58" />
+            <path d="M11.5 6.2L18.5 10l-7 3.8V6.2z" fill="#FFF0D6" />
+          </svg>
+        </span>
+        <span class="card-body">
+          <h2 class="card-title" data-i18n="title_yt_ia">sobre la ia</h2>
+          <p class="card-desc">youtube</p>
+        </span>
+        <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 12.6c4.8-.6 10.2-.5 15-.2" />
+          <path d="M14.2 6.8c2.2 1.9 3.9 3.6 5.2 5.4-1.7 1.8-3.4 3.5-5.4 5.1" />
+        </svg>
+      </a>
+
+      <!-- youtube: sobre la duda -->
+      <a
+        class="card-featured tilt-right"
         href="https://youtu.be/JyTMj3fVK0Y"
         target="_blank"
         rel="noopener noreferrer"
         data-link-name="youtube_duda"
+        data-lang-only="es"
       >
         <span class="card-icon" aria-hidden="true">
           <svg viewBox="0 0 28 20" fill="none">
@@ -881,11 +911,12 @@
 
       <!-- youtube: sobre la autocensura -->
       <a
-        class="card-featured tilt-right"
+        class="card-featured tilt-left"
         href="https://youtu.be/NeHjS9VdTOQ"
         target="_blank"
         rel="noopener noreferrer"
         data-link-name="youtube_autocensura"
+        data-lang-only="es"
       >
         <span class="card-icon" aria-hidden="true">
           <svg viewBox="0 0 28 20" fill="none">
@@ -905,14 +936,14 @@
 
       <!-- pragmagick.app -->
       <a
-        class="card-featured tilt-left"
+        class="card-featured tilt-right"
         href="https://pragmagick.app"
         target="_blank"
         rel="noopener noreferrer"
         data-link-name="pragmagick"
       >
         <span class="card-icon">
-          <img src="https://lorenaorlando.com/assets/PRAGMAGICKAPP.png" alt="" onerror="this.style.display='none'" />
+          <img src="https://pragmagick.app/brand/logo-circle.webp" alt="" onerror="this.style.display='none'" />
         </span>
         <span class="card-body">
           <h2 class="card-title">pragmagick.app</h2>
@@ -926,7 +957,7 @@
 
       <!-- portafolio de diseño web -->
       <a
-        class="card-featured tilt-right"
+        class="card-featured tilt-left"
         href="https://lorenaorlando.click"
         target="_blank"
         rel="noopener noreferrer"
@@ -953,7 +984,7 @@
 
       <!-- discografía -->
       <a
-        class="card-featured tilt-left"
+        class="card-featured tilt-right"
         href="https://lorenaorlando.com/#discografia"
         target="_blank"
         rel="noopener noreferrer"
@@ -978,7 +1009,7 @@
 
       <!-- portafolio de fotografía -->
       <a
-        class="card-featured tilt-right"
+        class="card-featured tilt-left"
         href="https://lorenaorlando.art"
         target="_blank"
         rel="noopener noreferrer"
@@ -1005,7 +1036,7 @@
 
     <section class="links-stack" aria-label="Más links">
       <!-- mi substack + Supascribe -->
-      <article class="card-normal-embed">
+      <article class="card-normal-embed" data-lang-only="es">
         <div class="card-embed-header">
           <span class="card-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
@@ -1055,20 +1086,20 @@
         </svg>
       </a>
 
-      <!-- dfos -->
+      <!-- indivirtual -->
       <a
         class="card-normal tilt-right"
-        href="https://lorenalandia.dfos.com"
+        href="https://oncyber.io/lorenaorlando?coords=-1.27x2.80x-16.15x1.76"
         target="_blank"
         rel="noopener noreferrer"
-        data-link-name="dfos"
+        data-link-name="indivirtual"
       >
         <span class="card-icon">
-          <img src="https://lorenaorlando.com/assets/DFOS.png" alt="" onerror="this.style.display='none'" />
+          <img src="https://lorenaorlando.com/assets/INDIVIRTUAL_CUT.webp" alt="" onerror="this.style.display='none'" />
         </span>
         <span class="card-body">
-          <h3 class="card-title">dfos</h3>
-          <p class="card-desc" data-i18n="desc_dfos">lorenalandia en dfos</p>
+          <h3 class="card-title">indivirtual</h3>
+          <p class="card-desc" data-i18n="desc_indivirtual">exposición de fotografía</p>
         </span>
         <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M4 12.6c4.8-.6 10.2-.5 15-.2" />
@@ -1083,6 +1114,7 @@
         target="_blank"
         rel="noopener noreferrer"
         data-link-name="amigaaah"
+        data-lang-only="es"
       >
         <span class="card-icon">
           <img src="https://lorenaorlando.com/assets/AMIGAH.png" alt="" onerror="this.style.display='none'" />
@@ -1090,6 +1122,31 @@
         <span class="card-body">
           <h3 class="card-title">amigaaah</h3>
           <p class="card-desc" data-i18n="desc_amigaaah">oráculo de stickers</p>
+        </span>
+        <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 12.6c4.8-.6 10.2-.5 15-.2" />
+          <path d="M14.2 6.8c2.2 1.9 3.9 3.6 5.2 5.4-1.7 1.8-3.4 3.5-5.4 5.1" />
+        </svg>
+      </a>
+
+      <!-- Hilando con hilandera (podcast en YouTube) -->
+      <a
+        class="card-normal tilt-right"
+        href="https://www.youtube.com/@lorenamariaorlando/podcasts"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-link-name="hilando_con_hilandera"
+        data-lang-only="es"
+      >
+        <span class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 28 20" fill="none">
+            <rect x="0.5" y="0.5" width="27" height="19" rx="5.5" fill="#DE1A58" />
+            <path d="M11.5 6.2L18.5 10l-7 3.8V6.2z" fill="#FFF0D6" />
+          </svg>
+        </span>
+        <span class="card-body">
+          <h3 class="card-title">Hilando con hilandera</h3>
+          <p class="card-desc" data-i18n="desc_hilandera">2017-2020, podcast con perspectiva de género sobre mujeres artistas venezolanas</p>
         </span>
         <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M4 12.6c4.8-.6 10.2-.5 15-.2" />
@@ -1154,6 +1211,7 @@
           hero_kicker: 'hola! soy',
           drag_me: 'tócame!',
           hero_tagline: 'y hago muuuchas cosas...',
+          title_yt_ia: 'sobre la ia',
           title_yt_duda: 'sobre la duda',
           title_yt_autocensura: 'sobre la autocensura',
           desc_pragmagick: 'app gratis para lecturas de tarot',
@@ -1167,8 +1225,9 @@
           desc_substack: 'brutalmente honesta: lo que escribo',
           open_substack: 'abrir substack ↗',
           title_3d_world: 'lorenalandia (mundo 3D)',
-          desc_dfos: 'lorenalandia en dfos',
+          desc_indivirtual: 'exposición de fotografía',
           desc_amigaaah: 'oráculo de stickers',
+          desc_hilandera: '2017-2020, podcast con perspectiva de género sobre mujeres artistas venezolanas',
           cookie_title: '¿me dejas contar las visitas?',
           cookie_text: 'Uso Google Analytics para saber qué partes del sitio se ven más. Usa cookies, pero nada de publicidad.',
           cookie_accept: 'dale!',
@@ -1178,6 +1237,7 @@
           hero_kicker: "hi! i'm",
           drag_me: 'drag me!',
           hero_tagline: 'and I do sooo many things...',
+          title_yt_ia: 'about ai',
           title_yt_duda: 'about doubt',
           title_yt_autocensura: 'about self-censorship',
           desc_pragmagick: 'free tarot reading app',
@@ -1191,8 +1251,9 @@
           desc_substack: 'brutalmente honesta: what I write',
           open_substack: 'open substack ↗',
           title_3d_world: 'lorenalandia (3D world)',
-          desc_dfos: 'lorenalandia on dfos',
+          desc_indivirtual: 'photography exhibition',
           desc_amigaaah: 'sticker oracle',
+          desc_hilandera: '2017-2020, gender-perspective podcast about Venezuelan women artists',
           cookie_title: 'can I count your visit?',
           cookie_text: 'I use Google Analytics to see which parts of the site get visited the most. It uses cookies, but zero ads.',
           cookie_accept: 'sure!',
@@ -1205,6 +1266,7 @@
       ----------------------------- */
       var langButtons = document.querySelectorAll('[data-lang-btn]');
       var i18nNodes = document.querySelectorAll('[data-i18n]');
+      var esOnlyNodes = document.querySelectorAll('[data-lang-only="es"]');
 
       function applyLanguage(lang) {
         var safeLang = lang === 'en' ? 'en' : 'es';
@@ -1216,6 +1278,10 @@
           if (dict[key]) {
             node.textContent = dict[key];
           }
+        });
+
+        esOnlyNodes.forEach(function (node) {
+          node.hidden = safeLang !== 'es';
         });
 
         langButtons.forEach(function (btn) {
